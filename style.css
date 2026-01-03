@@ -1,0 +1,82 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #f6d365, #fda085);
+}
+
+main {
+    width: 80%;
+    max-width: 900px;
+    margin: auto;
+    background-color: #faf0e6;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2),
+                0 6px 20px rgba(0, 0, 0, 0.19);
+    display: grid;
+    grid-template-areas:
+        "h h h"
+        "art art art"
+        "f f f";
+
+    border-radius: 16px;
+    overflow: hidden; 
+
+}
+
+header {
+    grid-area: h;
+    padding: 50px;
+    text-align: center;
+    background-image: url("kepek/header1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 300px;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    position: relative;
+}
+
+article {
+    grid-area: art;
+    padding: 50px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.kep {
+    background-color: white;
+    border-radius: 6px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    text-align: center;
+    padding: 10px;
+}
+
+.kep img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.kep:hover {
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+
+footer {
+    grid-area: f;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 700px) {
+    article {
+        grid-template-columns: 1fr;
+    }
+}

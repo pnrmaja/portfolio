@@ -1,0 +1,215 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #f6d365, #fda085);
+}
+
+main {
+    width: 80%;
+    max-width: 900px;
+    margin: auto;
+    background-color: #faf0e6;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2),
+                0 6px 20px rgba(0, 0, 0, 0.19);
+
+    display: grid;
+    grid-template-areas:
+        "h h h"
+        "n n n"
+        "art art art"
+        "f f f";
+
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+header {
+    grid-area: h;
+    height: 300px;
+    padding: 50px;
+
+    background-image: url("kepek/header1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: grid;
+    place-items: center;
+
+    color: white;
+    text-align: center;
+    position: relative;
+}
+
+header h1 {
+    font-size: 3rem;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+}
+
+nav {
+    grid-area: n;
+    background-color: #fda085;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 15px;
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: transform 0.2s, color 0.2s;
+}
+
+nav ul li a:hover {
+    transform: scale(1.2);
+    color: #fff3e0;
+}
+
+#active a {
+    border-bottom: 2px solid white;
+}
+
+article {
+    grid-area: art;
+    padding: 50px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+
+    align-items: stretch; 
+}
+
+.kep {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    padding: 20px;
+
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+}
+
+.kep h2 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.kep p {
+    text-align: left;
+    line-height: 1.5;
+}
+
+.kep ul {
+    list-style: none;   
+    padding: 0;
+    margin: 0;
+}
+
+
+
+.kep img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+
+.kep:hover {
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+
+.kep a {
+    text-decoration: none;        
+    color: #fda085;               
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.kep a:hover {
+    color: #f6d365;               
+}
+
+
+.kapcsolat-urlap {
+    display: grid;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.kapcsolat-urlap label {
+    font-weight: bold;
+}
+
+.kapcsolat-urlap input,
+.kapcsolat-urlap textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+}
+
+.kapcsolat-urlap input:focus,
+.kapcsolat-urlap textarea:focus {
+    outline: none;
+    border-color: #fda085;
+}
+
+.kapcsolat-urlap button {
+    justify-self: start;
+    background-color: #fda085;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.kapcsolat-urlap button:hover {
+    background-color: #f6d365;
+    transform: scale(1.05);
+}
+
+footer {
+    grid-area: f;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 900px) {
+    article {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        height: 200px;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav ul {
+        grid-auto-flow: row;   
+        justify-content: center; 
+        gap: 15px;             
+    }
+   
+}
